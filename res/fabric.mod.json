@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "salad_waxed_eggs",
+  "version": "0.1.0-beta.4+26.3",
+  "name": "Waxed Eggs",
+  "description": "Wax or craft sniffer and turtle eggs into collectible decoration blocks that cannot hatch or be trampled; scrape with an axe to resume hatching.",
+  "authors": [
+    "mushroom__salad"
+  ],
+  "environment": "*",
+  "mixins": [
+    "salad_waxed_eggs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-resource-loader-v1": "*",
+    "fabric-creative-tab-api-v1": "*"
+  },
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "salad.waxedeggs.Init"
+    ]
+  }
+}

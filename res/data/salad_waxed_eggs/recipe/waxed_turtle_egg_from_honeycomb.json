@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:turtle_egg",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "salad_waxed_eggs:waxed_turtle_egg"
+  }
+}

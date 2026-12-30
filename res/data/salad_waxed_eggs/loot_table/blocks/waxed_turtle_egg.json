@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_silk_touch",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "salad_waxed_eggs:waxed_turtle_egg"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "salad_waxed_eggs:blocks/waxed_turtle_egg"
+}
