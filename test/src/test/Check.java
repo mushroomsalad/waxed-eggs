@@ -99,7 +99,7 @@ public final class Check {
         var target=RemoveBlockGoal.class.getDeclaredMethod("isValidTarget",net.minecraft.world.level.LevelReader.class,BlockPos.class);target.setAccessible(true);
         l.setBlockAndUpdate(t.above(),Blocks.AIR.defaultBlockState());l.setBlockAndUpdate(t.above(2),Blocks.AIR.defaultBlockState());
         ok(!(boolean)target.invoke(goal,l,t),"zombie destructive goal rejects native waxed turtle egg");
-        var drops=Block.getDrops(ws,l,s,null);
+        var drops=Block.getDrops(ws,l,s,null,player,ItemStack.EMPTY);
         ok(drops.size()==1 && drops.getFirst().is(WaxBlocks.SNIFFER_ITEM),"sniffer loot returns waxed item");
         var silk=new ItemStack(Items.DIAMOND_PICKAXE);
         silk.enchant(l.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.SILK_TOUCH),1);

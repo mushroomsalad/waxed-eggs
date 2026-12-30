@@ -1,7 +1,7 @@
 package salad.waxedeggs.mixin;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.BuiltinRegistryBuilder;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.entity.ai.goal.RemoveBlockGoal;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -79,10 +79,10 @@ abstract class Cleanup {
 }
 
 
-@Mixin(BuiltInRegistries.class)
+@Mixin(BuiltinRegistryBuilder.class)
 abstract class Registration {
     @Inject(method = "createContents", at = @At("RETURN"))
-    private static void saladRegister(CallbackInfo ci) { WaxBlocks.register(); }
+    private void saladRegister(CallbackInfo ci) { if (WaxBlocks.SNIFFER == null) WaxBlocks.register(); }
 }
 
 @Mixin(RemoveBlockGoal.class)

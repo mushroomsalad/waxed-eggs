@@ -4,11 +4,11 @@ Preserve turtle and sniffer eggs as decorations with honeycomb. Wax placed eggs 
 
 Waxed eggs keep their appearance; they have separate item/block names, retain hatch stage while placed, and preserve turtle cluster count during waxing/scraping. Normal egg mechanics remain unchanged. Harvest waxed turtle eggs with Silk Touch, as with vanilla turtle eggs. Waxed sniffer eggs drop normally.
 
-For the Minecraft 26.4.1 build, see the [fabric-26.4.1 branch](https://github.com/mushroomsalad/waxed-eggs/tree/fabric-26.4.1).
+For Minecraft 26.3, see [main](https://github.com/mushroomsalad/waxed-eggs/tree/main).
 
 ## Installation
 
-- Minecraft 26.3
+- Minecraft 26.4.1
 - Fabric Loader 0.20.1+
 - Version-matched Fabric API
 - Java 25

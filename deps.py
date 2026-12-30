@@ -51,9 +51,9 @@ with concurrent.futures.ThreadPoolExecutor(2) as pool:
 
 # Exact Fabric API modules used by the test harness and creative tab API.
 def api():
-    name="fabric-api-0.170.0+26.3.jar"
-    data=get("https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/"+name.replace("+","%2B"))
-    assert hashlib.sha512(data).hexdigest()=="a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854", "Fabric API checksum mismatch"
+    name="fabric-api-0.170.1+26.4.1.jar"
+    data=get("https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/"+name.replace("+","%2B"))
+    assert hashlib.sha512(data).hexdigest()=="376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4", "Fabric API checksum mismatch"
     save(p/name,data)
     (p/"lib").mkdir(exist_ok=True)
     mods=root/"test/run/mods";mods.mkdir(parents=True,exist_ok=True)
