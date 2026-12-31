@@ -6,3 +6,6 @@ build/
 run/
 saves/
 .env
+forge-deps/
+tool-libs/
+META-INF/

@@ -1,17 +1,14 @@
 plugins {
-  id 'fabric-loom' version '1.8.13'
-  id 'java'
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
 }
-version = '0.1.0-beta.6+1.20.1-fabric'
 group = 'salad.waxedeggs'
-base { archivesName = 'salad-waxed-eggs' }
-repositories { maven { url = 'https://maven.fabricmc.net/' }; mavenCentral() }
-dependencies {
-  minecraft 'com.mojang:minecraft:1.20.1'
-  mappings loom.officialMojangMappings()
-  modImplementation 'net.fabricmc:fabric-loader:0.16.14'
-  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.13+1.20.1'
+version = '0.1.0-beta.6+1.20.1-forge'
+base.archivesName = 'salad-waxed-eggs'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
 }
-sourceSets { main { java.srcDirs = ['src']; resources.srcDirs = ['res'] } }
-java { toolchain { languageVersion = JavaLanguageVersion.of(17) }; withSourcesJar() }
-tasks.withType(JavaCompile).configureEach { options.release = 17; options.encoding = 'UTF-8' }
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.4.22' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 17 }
+jar.finalizedBy('reobfJar')

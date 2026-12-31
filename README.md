@@ -1,7 +1,7 @@
-# Waxed Eggs — Fabric 1.20.1
+# Waxed Eggs - Forge 1.20.1
 
-Wax sniffer and turtle eggs with honeycomb, or craft them using an egg and honeycomb. Waxed eggs never hatch; waxed turtle eggs cannot be trampled and zombies ignore them. Scrape with an axe to resume hatching. Waxed sniffer eggs drop without Silk Touch; waxed turtle eggs require Silk Touch. Both use white names matching vanilla 1.20.1.
+Minecraft 1.20.1, Forge 47.4.22, Java 17. Wax sniffer and turtle eggs with honeycomb or craft them together, and scrape with an axe to restore hatching. Waxed turtle eggs resist trampling. Beta.6 uses normal white sniffer egg rarity on Minecraft 1.20.1.
 
-Requires Java 17, Fabric Loader 0.16.14+, Fabric API 0.92.13+1.20.1 (tested). Single-player gameplay tested; multiplayer unverified. MIT license.
+Single-player beta.5 gameplay inspected Dec 31, 2026; beta.6 applies the previously prepared rarity parity correction. Multiplayer not verified. Separate loader-specific build. MIT code license; see NOTICE.
 
-Source in src/ and res/. Build with JDK 17 and Gradle 8.10.2 using `gradle build`; standard Loom configuration is supplied but the exact shipped binary was built using the official 1.20.1 mappings and Tiny Remapper in the isolated build workflow.
+The included ForgeGradle scaffold is for building from source; the distributed binary was compiled and remapped directly against the verified Forge/Minecraft APIs.
