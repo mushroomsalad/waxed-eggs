@@ -1,7 +1,7 @@
-# Waxed Eggs — NeoForge 1.21.1
+# Waxed Eggs — Fabric 1.21.1
 
-Wax sniffer and turtle eggs using honeycomb (or craft an egg with honeycomb) to prevent hatching. Waxed turtle eggs resist trampling and zombies ignore them. Scrape with an axe to resume hatching. Waxed sniffer eggs can be harvested without Silk Touch; waxed turtle eggs require Silk Touch. Both match the original eggs' white item rarity in this Minecraft version.
+Wax sniffer and turtle eggs with honeycomb, or craft them from an egg and honeycomb. Waxed eggs never hatch and waxed turtle eggs cannot be trampled; use an axe to remove the wax. Waxed sniffer eggs drop without Silk Touch; waxed turtle eggs require Silk Touch. Both match vanilla white rarity on Minecraft 1.21.1.
 
-**Requirements:** Minecraft 1.21.1, NeoForge 21.1.265 (Java 21). Install on client and server. Single-player tested; multiplayer is not verified.
+Requires Java 21, Fabric Loader 0.16.14 or later, and Fabric API. Single-player gameplay tested; multiplayer unverified. MIT license.
 
-Build with a Java 21 JDK and Gradle compatible with NeoForge ModDevGradle 2.0.150: `gradle build`. See LICENSE and NOTICE.
+Build with JDK 21 and Gradle 8.10.2 using `gradle build`; use the remapped JAR in `build/libs`. The Loom configuration is supplied for standard builds.
