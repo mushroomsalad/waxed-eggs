@@ -1,1 +1,0 @@
-{"required":true,"package":"test.mixin","compatibilityLevel":"JAVA_25","mixins":["Tick"],"injectors":{"defaultRequire":1}}

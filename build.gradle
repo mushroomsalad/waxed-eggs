@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+group = 'salad.waxedeggs'
+version = '0.1.0-beta.6+1.21.1-neoforge'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+base.archivesName = 'salad-waxed-eggs'
+neoForge {
+    version = '21.1.265'
+    mods {
+        salad_waxed_eggs {
+            sourceSet sourceSets.main
+        }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(Jar).configureEach { preserveFileTimestamps = false; reproducibleFileOrder = true }

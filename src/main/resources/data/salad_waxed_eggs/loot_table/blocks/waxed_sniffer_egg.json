@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "salad_waxed_eggs:waxed_sniffer_egg"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "salad_waxed_eggs:blocks/waxed_sniffer_egg"
+}

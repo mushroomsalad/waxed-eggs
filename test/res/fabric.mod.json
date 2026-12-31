@@ -1,1 +1,0 @@
-{"schemaVersion":1,"id":"salad_wax_check","version":"1.0.0","name":"Private Wax Regression Test","entrypoints":{"preLaunch":["test.Start"]},"mixins":["test.mixins.json"],"depends":{"salad_waxed_eggs":"*","minecraft":"26.3"}}

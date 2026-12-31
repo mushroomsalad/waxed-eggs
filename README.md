@@ -1,26 +1,7 @@
-# Waxed Eggs
+# Waxed Eggs — NeoForge 1.21.1
 
-Preserve turtle and sniffer eggs as decorations with honeycomb. Wax placed eggs or craft an ordinary egg with one honeycomb. Waxed eggs never hatch; waxed turtle eggs cannot be trampled. Use an axe on a placed waxed egg to remove wax and resume hatching.
+Wax sniffer and turtle eggs using honeycomb (or craft an egg with honeycomb) to prevent hatching. Waxed turtle eggs resist trampling and zombies ignore them. Scrape with an axe to resume hatching. Waxed sniffer eggs can be harvested without Silk Touch; waxed turtle eggs require Silk Touch. Both match the original eggs' white item rarity in this Minecraft version.
 
-Waxed eggs keep their appearance; they have separate item/block names, retain hatch stage while placed, and preserve turtle cluster count during waxing/scraping. Normal egg mechanics remain unchanged. Harvest waxed turtle eggs with Silk Touch, as with vanilla turtle eggs. Waxed sniffer eggs drop normally.
+**Requirements:** Minecraft 1.21.1, NeoForge 21.1.265 (Java 21). Install on client and server. Single-player tested; multiplayer is not verified.
 
-For the Minecraft 26.4.1 build, see the [fabric-26.4.1 branch](https://github.com/mushroomsalad/waxed-eggs/tree/fabric-26.4.1).
-
-## Installation
-
-- Minecraft 26.3
-- Fabric Loader 0.20.1+
-- Version-matched Fabric API
-- Java 25
-
-Install on both client and server for multiplayer; multiplayer has not been verified. This is a beta; back up worlds before installing or removing it.
-
-## Building
-
-Install JDK 25, Python 3, bash and zip tools. Run `python3 deps.py`, then `JAVA_HOME=/path/to/jdk25 bash build.sh`. Build scripts download official game and loader dependencies and verify known checksums. No Minecraft game binaries are included.
-
-Run `JAVA_HOME=/path/to/jdk25 bash test.sh` to repeat the isolated tests. The GameTest harness uses only the exact version-matched Fabric resource loader, creative tab and API base modules. The full Fabric API is required for normal play.
-
-## License
-
-[MIT](LICENSE). See [NOTICE](NOTICE) for game-asset boundaries.
+Build with a Java 21 JDK and Gradle compatible with NeoForge ModDevGradle 2.0.150: `gradle build`. See LICENSE and NOTICE.
