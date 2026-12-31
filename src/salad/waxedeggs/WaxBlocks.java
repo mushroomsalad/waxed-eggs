@@ -20,10 +20,10 @@ public final class WaxBlocks {
     public static Item SNIFFER_ITEM, TURTLE_ITEM;
     private WaxBlocks() {}
     public static Block createSniffer() {
-        return SNIFFER = new FixedSniffer(BlockBehaviour.Properties.ofFullCopy(Blocks.SNIFFER_EGG));
+        return SNIFFER = new FixedSniffer(BlockBehaviour.Properties.copy(Blocks.SNIFFER_EGG));
     }
     public static Block createTurtle() {
-        return TURTLE = new FixedTurtle(BlockBehaviour.Properties.ofFullCopy(Blocks.TURTLE_EGG));
+        return TURTLE = new FixedTurtle(BlockBehaviour.Properties.copy(Blocks.TURTLE_EGG));
     }
     public static Item createSnifferItem() {
         return SNIFFER_ITEM = new BlockItem(SNIFFER, new Item.Properties().rarity(Rarity.COMMON));

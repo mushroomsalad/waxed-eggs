@@ -30,7 +30,7 @@ public final class WaxedEggs {
             if (!p.getAbilities().instabuild) stack.shrink(1);
             server.levelEvent(null,LevelEvent.PARTICLES_AND_SOUND_WAX_ON,pos,0);
         } else {
-            stack.hurtAndBreak(1,p,net.minecraft.world.entity.LivingEntity.getSlotForHand(ctx.getHand()));
+            stack.hurtAndBreak(1,p,user->user.broadcastBreakEvent(ctx.getHand()));
             server.levelEvent(null,LevelEvent.PARTICLES_WAX_OFF,pos,0);
             server.playSound(null,pos,SoundEvents.AXE_WAX_OFF,SoundSource.BLOCKS,1f,1f);
         }
